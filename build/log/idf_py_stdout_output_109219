@@ -1,0 +1,547 @@
+Command: /home/misha/.espressif/python_env/idf5.5_py3.12_env/bin/python /home/misha/esp/esp-idf/tools/idf_monitor.py -p /dev/ttyACM1 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32c3 --revision 3 --decode-panic backtrace /home/misha/Projects/ftm/build/ftm.elf /home/misha/Projects/ftm/build/bootloader/bootloader.elf -m '/home/misha/.espressif/python_env/idf5.5_py3.12_env/bin/python' '/home/misha/esp/esp-idf/tools/idf.py'
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0xd (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4004c97e
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fcd5830,len:0x1fac
+load:0x403cbf10,len:0xc9c
+load:0x403ce710,len:0x3664
+entry 0x403cbf1a
+[0;32mI (24) boot: ESP-IDF v5.5.1 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Dec  8 2025 00:43:16[0m
+D (24) bootloader_flash: XMC chip detected by RDID (00204016), skip.
+D (25) bootloader_flash: mmu set block paddr=0x00000000 (was 0xffffffff)
+D (25) bootloader_flash: mmu set block paddr=0x00000000 (was 0xffffffff)
+D (25) bootloader_flash: mmu set block paddr=0x00000000 (was 0xffffffff)
+D (25) bootloader_flash: mmu set block paddr=0x00000000 (was 0xffffffff)
+D (26) bootloader_flash: mmu set block paddr=0x00000000 (was 0xffffffff)
+D (26) bootloader_flash: mmu set block paddr=0x00000000 (was 0xffffffff)
+[0;32mI (26) boot: chip revision: v0.3[0m
+[0;32mI (26) boot: efuse block revision: v1.2[0m
+D (26) boot.esp32c3: magic e9
+D (27) boot.esp32c3: segments 03
+D (27) boot.esp32c3: spi_mode 02
+D (27) boot.esp32c3: spi_speed 0f
+D (27) boot.esp32c3: spi_size 01
+[0;32mI (27) boot.esp32c3: SPI Speed      : 80MHz[0m
+[0;32mI (27) boot.esp32c3: SPI Mode       : DIO[0m
+[0;32mI (27) boot.esp32c3: SPI Flash Size : 2MB[0m
+D (27) boot: Enabling RTCWDT(9000 ms)
+[0;32mI (28) boot: Enabling RNG early entropy source...[0m
+D (28) bootloader_flash: rodata starts from paddr=0x00008000, size=0xc00, will be mapped to vaddr=0x3c000000
+V (28) bootloader_flash: after mapping, starting from paddr=0x00000000 and vaddr=0x3c000000, 0x10000 bytes are mapped
+D (28) boot: mapped partition table 0x8000 at 0x3c008000
+D (29) flash_parts: partition table verified, 4 entries
+[0;32mI (29) boot: Partition Table:[0m
+[0;32mI (29) boot: ## Label            Usage          Type ST Offset   Length[0m
+D (29) boot: load partition table entry 0x3c008000
+D (29) boot: type=1 subtype=2
+[0;32mI (29) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+D (30) boot: load partition table entry 0x3c008020
+D (30) boot: type=1 subtype=1
+[0;32mI (30) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+D (30) boot: load partition table entry 0x3c008040
+D (30) boot: type=0 subtype=0
+[0;32mI (31) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (31) boot: End of partition table[0m
+D (31) boot: Trying partition index -1 offs 0x10000 size 0x100000
+D (31) esp_image: reading image header @ 0x10000
+D (31) bootloader_flash: mmu set block paddr=0x00010000 (was 0xffffffff)
+D (32) bootloader_flash: mmu set block paddr=0x00010000 (was 0xffffffff)
+D (32) bootloader_flash: mmu set block paddr=0x00010000 (was 0xffffffff)
+D (32) bootloader_flash: mmu set block paddr=0x00010000 (was 0xffffffff)
+D (33) bootloader_flash: mmu set block paddr=0x00010000 (was 0xffffffff)
+D (33) bootloader_flash: mmu set block paddr=0x00010000 (was 0xffffffff)
+D (33) esp_image: image header: 0xe9 0x06 0x02 0x01 403803f2
+V (33) esp_image: loading segment header 0 at offset 0x10018
+D (34) bootloader_flash: mmu set block paddr=0x00010000 (was 0xffffffff)
+D (34) bootloader_flash: mmu set block paddr=0x00010000 (was 0xffffffff)
+V (34) esp_image: segment data length 0x1e9cc data starts 0x10020
+V (34) esp_image: MMU page size 0x10000
+V (35) esp_image: segment 0 map_segment 1 segment_data_offs 0x10020 load_addr 0x3c0a0020
+[0;32mI (35) esp_image: segment 0: paddr=00010020 vaddr=3c0a0020 size=1e9cch (125388) map[0m
+D (35) esp_image: free data page_count 0x00000080
+D (35) bootloader_flash: rodata starts from paddr=0x00010020, size=0x1e9cc, will be mapped to vaddr=0x3c000000
+V (36) bootloader_flash: after mapping, starting from paddr=0x00010000 and vaddr=0x3c000000, 0x20000 bytes are mapped
+V (56) esp_image: loading segment header 1 at offset 0x2e9ec
+D (56) bootloader_flash: mmu set block paddr=0x00020000 (was 0xffffffff)
+D (56) bootloader_flash: mmu set block paddr=0x00020000 (was 0xffffffff)
+V (57) esp_image: segment data length 0x1624 data starts 0x2e9f4
+V (57) esp_image: MMU page size 0x10000
+V (57) esp_image: segment 1 map_segment 0 segment_data_offs 0x2e9f4 load_addr 0x3fc95600
+[0;32mI (57) esp_image: segment 1: paddr=0002e9f4 vaddr=3fc95600 size=01624h (  5668) load[0m
+D (58) esp_image: free data page_count 0x00000080
+D (58) bootloader_flash: rodata starts from paddr=0x0002e9f4, size=0x1624, will be mapped to vaddr=0x3c000000
+V (58) bootloader_flash: after mapping, starting from paddr=0x00020000 and vaddr=0x3c000000, 0x20000 bytes are mapped
+V (60) esp_image: loading segment header 2 at offset 0x30018
+D (60) bootloader_flash: mmu set block paddr=0x00030000 (was 0xffffffff)
+D (60) bootloader_flash: mmu set block paddr=0x00030000 (was 0xffffffff)
+V (60) esp_image: segment data length 0x9eda0 data starts 0x30020
+V (61) esp_image: MMU page size 0x10000
+V (61) esp_image: segment 2 map_segment 1 segment_data_offs 0x30020 load_addr 0x42000020
+[0;32mI (61) esp_image: segment 2: paddr=00030020 vaddr=42000020 size=9eda0h (650656) map[0m
+D (61) esp_image: free data page_count 0x00000080
+D (62) bootloader_flash: rodata starts from paddr=0x00030020, size=0x9eda0, will be mapped to vaddr=0x3c000000
+V (62) bootloader_flash: after mapping, starting from paddr=0x00030000 and vaddr=0x3c000000, 0xa0000 bytes are mapped
+V (164) esp_image: loading segment header 3 at offset 0xcedc0
+D (164) bootloader_flash: mmu set block paddr=0x000c0000 (was 0xffffffff)
+D (164) bootloader_flash: mmu set block paddr=0x000c0000 (was 0xffffffff)
+V (165) esp_image: segment data length 0x1900 data starts 0xcedc8
+V (165) esp_image: MMU page size 0x10000
+V (165) esp_image: segment 3 map_segment 0 segment_data_offs 0xcedc8 load_addr 0x3fc96c24
+[0;32mI (165) esp_image: segment 3: paddr=000cedc8 vaddr=3fc96c24 size=01900h (  6400) load[0m
+D (166) esp_image: free data page_count 0x00000080
+D (166) bootloader_flash: rodata starts from paddr=0x000cedc8, size=0x1900, will be mapped to vaddr=0x3c000000
+V (166) bootloader_flash: after mapping, starting from paddr=0x000c0000 and vaddr=0x3c000000, 0x20000 bytes are mapped
+V (168) esp_image: loading segment header 4 at offset 0xd06c8
+D (168) bootloader_flash: mmu set block paddr=0x000d0000 (was 0xffffffff)
+D (168) bootloader_flash: mmu set block paddr=0x000d0000 (was 0xffffffff)
+V (169) esp_image: segment data length 0x1555c data starts 0xd06d0
+V (169) esp_image: MMU page size 0x10000
+V (169) esp_image: segment 4 map_segment 0 segment_data_offs 0xd06d0 load_addr 0x40380000
+[0;32mI (169) esp_image: segment 4: paddr=000d06d0 vaddr=40380000 size=1555ch ( 87388) load[0m
+D (170) esp_image: free data page_count 0x00000080
+D (170) bootloader_flash: rodata starts from paddr=0x000d06d0, size=0x1555c, will be mapped to vaddr=0x3c000000
+V (170) bootloader_flash: after mapping, starting from paddr=0x000d0000 and vaddr=0x3c000000, 0x20000 bytes are mapped
+V (187) esp_image: loading segment header 5 at offset 0xe5c2c
+D (187) bootloader_flash: mmu set block paddr=0x000e0000 (was 0xffffffff)
+D (187) bootloader_flash: mmu set block paddr=0x000e0000 (was 0xffffffff)
+V (188) esp_image: segment data length 0x20 data starts 0xe5c34
+V (188) esp_image: MMU page size 0x10000
+V (188) esp_image: segment 5 map_segment 0 segment_data_offs 0xe5c34 load_addr 0x50000000
+[0;32mI (188) esp_image: segment 5: paddr=000e5c34 vaddr=50000000 size=00020h (    32) load[0m
+D (189) esp_image: free data page_count 0x00000080
+D (189) bootloader_flash: rodata starts from paddr=0x000e5c34, size=0x20, will be mapped to vaddr=0x3c000000
+V (189) bootloader_flash: after mapping, starting from paddr=0x000e0000 and vaddr=0x3c000000, 0x10000 bytes are mapped
+V (190) esp_image: image start 0x00010000 end of last section 0x000e5c54
+D (190) bootloader_flash: mmu set block paddr=0x000e0000 (was 0xffffffff)
+D (190) bootloader_flash: mmu set block paddr=0x000e0000 (was 0xffffffff)
+D (190) bootloader_flash: mmu set block paddr=0x000e0000 (was 0xffffffff)
+D (191) bootloader_flash: mmu set block paddr=0x000e0000 (was 0xffffffff)
+D (191) bootloader_flash: mmu set block paddr=0x000e0000 (was 0xffffffff)
+D (191) bootloader_flash: mmu set block paddr=0x000e0000 (was 0xffffffff)
+D (191) bootloader_flash: mmu set block paddr=0x000e0000 (was 0xffffffff)
+D (192) bootloader_flash: mmu set block paddr=0x000e0000 (was 0xffffffff)
+D (192) bootloader_flash: mmu set block paddr=0x000e0000 (was 0xffffffff)
+D (192) bootloader_flash: mmu set block paddr=0x000e0000 (was 0xffffffff)
+D (192) bootloader_flash: mmu set block paddr=0x000e0000 (was 0xffffffff)
+D (193) boot: Calculated hash: 936f4d2a3a84e0182714d05e5dc619aed9d06a3ea6319dca66615d4c6b4db6c6
+[0;32mI (199) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (199) boot: Disabling RNG early entropy source...[0m
+D (199) boot: Mapping segment 0 as DROM
+D (199) boot: Mapping segment 2 as IROM
+D (199) boot: calling set_cache_and_start_app
+D (200) boot: configure drom and irom and start
+V (200) boot: rodata starts from paddr=0x00010020, vaddr=0x3c0a0020, size=0x1e9cc
+V (200) boot: after mapping rodata, starting from paddr=0x00010000 and vaddr=0x3c0a0000, 0x20000 bytes are mapped
+V (200) boot: mapped one page of the rodata, from paddr=0x00010000 and vaddr=0x3c7f0000, 0x10000 bytes are mapped
+V (201) boot: text starts from paddr=0x00030020, vaddr=0x42000020, size=0x9eda0
+V (201) boot: after mapping text, starting from paddr=0x00030000 and vaddr=0x42000000, 0xa0000 bytes are mapped
+D (202) boot: start: 0x403803f2
+V (202) mmap: after coalescing, 1 regions are left
+[0;32mI (202) cpu_start: Unicore app[0m
+D (202) cpu_start: Pro cpu up
+D (210) clk: RTC_SLOW_CLK calibration value: 3761331
+V CACHE_ERR: access error intr clr & ena mask is: 0x3f
+V CACHE_ERR: illegal error intr clr & ena mask is: 0x23
+D (211) cpu_start: calling init function: 0x420002e6 on core: 0
+D (211) cpu_start: calling init function: 0x42000b2c on core: 0
+[0;32mI (211) cpu_start: Pro cpu start user code[0m
+[0;32mI (211) cpu_start: cpu freq: 160000000 Hz[0m
+D (211) cpu_start: calling init function: 0x42000190 on core: 0
+[0;32mI (212) app_init: Application information:[0m
+[0;32mI (212) app_init: Project name:     ftm[0m
+[0;32mI (212) app_init: App version:      1[0m
+[0;32mI (212) app_init: Compile time:     Dec  8 2025 00:43:15[0m
+[0;32mI (212) app_init: ELF file SHA256:  d7dee3740...[0m
+[0;32mI (212) app_init: ESP-IDF:          v5.5.1[0m
+D (212) cpu_start: calling init function: 0x420002f8 on core: 0
+[0;32mI (212) efuse_init: Min chip rev:     v0.3[0m
+[0;32mI (212) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (213) efuse_init: Chip rev:         v0.3[0m
+D (213) cpu_start: calling init function: 0x42002748 on core: 0
+V (213) memory_layout: reserved range is 0x3c0be91c - 0x3c0be93c
+D (213) memory_layout: Checking 5 reserved memory ranges:
+D (213) memory_layout: Reserved memory range 0x3fc80000 - 0x3fc95600
+D (213) memory_layout: Reserved memory range 0x3fc95600 - 0x3fc9c8f0
+D (214) memory_layout: Reserved memory range 0x3fcdf060 - 0x3fce0000
+D (214) memory_layout: Reserved memory range 0x50000000 - 0x50000020
+D (214) memory_layout: Reserved memory range 0x50001fe8 - 0x50002000
+D (214) memory_layout: Building list of available memory regions:
+V (214) memory_layout: Examining memory region 0x3fc80000 - 0x3fca0000
+V (215) memory_layout: Start of region 0x3fc80000 - 0x3fca0000 overlaps reserved 0x3fc80000 - 0x3fc95600
+V (215) memory_layout: Start of region 0x3fc95600 - 0x3fca0000 overlaps reserved 0x3fc95600 - 0x3fc9c8f0
+D (215) memory_layout: Available memory region 0x3fc9c8f0 - 0x3fca0000
+V (215) memory_layout: Examining memory region 0x3fca0000 - 0x3fcc0000
+D (216) memory_layout: Available memory region 0x3fca0000 - 0x3fcc0000
+V (216) memory_layout: Examining memory region 0x3fcc0000 - 0x3fcdc710
+D (216) memory_layout: Available memory region 0x3fcc0000 - 0x3fcdc710
+V (216) memory_layout: Examining memory region 0x3fcdc710 - 0x3fce0000
+V (216) memory_layout: End of region 0x3fcdc710 - 0x3fce0000 overlaps reserved 0x3fcdf060 - 0x3fce0000
+D (217) memory_layout: Available memory region 0x3fcdc710 - 0x3fcdf060
+V (217) memory_layout: Examining memory region 0x50000000 - 0x50002000
+V (217) memory_layout: Start of region 0x50000000 - 0x50002000 overlaps reserved 0x50000000 - 0x50000020
+V (217) memory_layout: End of region 0x50000020 - 0x50002000 overlaps reserved 0x50001fe8 - 0x50002000
+D (218) memory_layout: Available memory region 0x50000020 - 0x50001fe8
+[0;32mI (218) heap_init: Initializing. RAM available for dynamic allocation:[0m
+D (218) heap_init: New heap initialised at 0x3fc9c8f0
+[0;32mI (218) heap_init: At 3FC9C8F0 len 00023710 (141 KiB): RAM[0m
+D (218) heap_init: New heap initialised at 0x3fcc0000
+[0;32mI (218) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM[0m
+[0;32mI (219) heap_init: At 3FCDC710 len 00002950 (10 KiB): Retention RAM[0m
+D (219) heap_init: New heap initialised at 0x50000020
+[0;32mI (219) heap_init: At 50000020 len 00001FC8 (7 KiB): RTCRAM[0m
+D (219) cpu_start: calling init function: 0x42000032 on core: 0
+D (219) cpu_start: calling init function: 0x4200543c on core: 0
+D (219) cpu_start: calling init function: 0x42000ba4 on core: 0
+V (220) intr_alloc: esp_intr_alloc_intrstatus (cpu 0): checking args
+V (220) intr_alloc: esp_intr_alloc_intrstatus (cpu 0): Args okay. Resulting flags 0x40E
+D (220) intr_alloc: Connected src 27 to int 2 (cpu 0)
+D (220) cpu_start: calling init function: 0x42000bc6 on core: 0
+D (221) cpu_start: calling init function: 0x4200684c on core: 0
+D (221) cpu_start: calling init function: 0x420089ee on core: 0
+D (221) cpu_start: calling init function: 0x42007378 on core: 0
+D (221) cpu_start: calling init function: 0x4200544a on core: 0
+D (221) cpu_start: calling init function: 0x42000bd6 on core: 0
+V (222) memspi: raw_chip_id: 164020
+
+V (222) memspi: chip_id: 204016
+
+V (222) memspi: raw_chip_id: 164020
+
+V (222) memspi: chip_id: 204016
+
+D (222) spi_flash: trying chip: issi
+D (222) spi_flash: trying chip: gd
+D (222) spi_flash: trying chip: mxic
+D (222) spi_flash: trying chip: winbond
+D (222) spi_flash: trying chip: boya
+D (223) spi_flash: trying chip: th
+D (223) spi_flash: trying chip: generic
+[0;32mI (223) spi_flash: detected chip: generic[0m
+[0;32mI (223) spi_flash: flash io: dio[0m
+[0;33mW (223) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+D (223) cpu_start: calling init function: 0x420003de on core: 0
+D (223) cpu_start: calling init function: 0x4207e3d2
+D (224) cpu_start: calling init function: 0x4207e356
+D (224) cpu_start: calling init function: 0x4207de92
+D (224) cpu_start: calling init function: 0x42054fee
+D (224) efuse: BLK2 REG4 [0-1], len=2 bits
+D (224) efuse: BLK2 REG5 [18-27], len=10 bits
+V (224) adc_share_hw_ctrl: Calib(V1) ADC2 atten=3: 068B
+D (225) cpu_start: calling init function: 0x420178d6
+D (225) cpu_start: calling init function: 0x40384ff2
+D (225) cpu_start: calling init function: 0x420532d0 on core: 0
+V (225) intr_alloc: esp_intr_alloc_intrstatus (cpu 0): checking args
+V (225) intr_alloc: esp_intr_alloc_intrstatus (cpu 0): Args okay. Resulting flags 0xC02
+D (226) intr_alloc: Connected src 39 to int 3 (cpu 0)
+D (226) cpu_start: calling init function: 0x42001b18 on core: 0
+D (226) cpu_start: calling init function: 0x42002cfc on core: 0
+D (226) cpu_start: calling init function: 0x42003b2e on core: 0
+[0;32mI (226) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (226) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+D (227) cpu_start: calling init function: 0x42000c28 on core: 0
+D (227) cpu_start: calling init function: 0x42005ef0 on core: 0
+D (227) cpu_start: calling init function: 0x42000c38 on core: 0
+V (227) intr_alloc: esp_intr_alloc_intrstatus (cpu 0): checking args
+V (227) intr_alloc: esp_intr_alloc_intrstatus (cpu 0): Args okay. Resulting flags 0x40E
+D (228) intr_alloc: Connected src 50 to int 4 (cpu 0)
+D (228) app_start: Starting scheduler on CPU0
+V (228) intr_alloc: esp_intr_alloc_intrstatus (cpu 0): checking args
+V (228) intr_alloc: esp_intr_alloc_intrstatus (cpu 0): Args okay. Resulting flags 0x402
+D (228) intr_alloc: Connected src 37 to int 5 (cpu 0)
+[0;32mI (228) main_task: Started on CPU0[0m
+D (228) heap_init: New heap initialised at 0x3fcdc710
+V (228) intr_alloc: esp_intr_alloc_intrstatus (cpu 0): checking args
+V (228) intr_alloc: esp_intr_alloc_intrstatus (cpu 0): Args okay. Resulting flags 0xE
+D (228) intr_alloc: Connected src 33 to int 7 (cpu 0)
+[0;32mI (228) main_task: Calling app_main()[0m
+V (228) partition: Loading the partition table
+V (228) mmap: actual_mapped_len is 0x10000
+V (228) calculated md5: 0x3fc9f488   f4 ad 4f 45 38 56 4b 5d  74 35 b6 2c 75 b6 95 24  |..OE8VK]t5.,u..$|
+V (228) stored md5: 0x3c0c8070   f4 ad 4f 45 38 56 4b 5d  74 35 b6 2c 75 b6 95 24  |..OE8VK]t5.,u..$|
+V (228) partition: Partition table MD5 verified
+D (238) esp_netif_lwip: LwIP stack has been initialized
+D (238) esp_netif_lwip: esp-netif has been successfully initialized
+D (238) event: running task for loop 0x3fca19b8
+D (238) event: created task for loop 0x3fca19b8
+D (238) event: created event loop 0x3fca19b8
+[0;32mI (238) pp: pp rom version: 9387209[0m
+[0;32mI (238) net80211: net80211 rom version: 9387209[0m
+D (238) nvs: nvs_open_from_partition misc 1
+V (248) esp_adapter: thread sem create: sem=0x3fca519c
+V (248) esp_adapter: thread sem get: sem=0x3fca519c
+D (248) efuse: BLK1 REG1 [8-15], len=8 bits
+D (248) efuse: BLK1 REG1 [0-7], len=8 bits
+D (248) efuse: BLK1 REG0 [24-31], len=8 bits
+D (248) efuse: BLK1 REG0 [16-23], len=8 bits
+D (248) efuse: BLK1 REG0 [8-15], len=8 bits
+D (248) efuse: BLK1 REG0 [0-7], len=8 bits
+D (248) nvs: nvs_open_from_partition nvs.net80211 1
+D (248) nvs: nvs_get opmode 1
+D (248) nvs: nvs_get_str_or_blob sta.ssid
+D (248) nvs: nvs_get sta.authmode 1
+D (248) nvs: nvs_get_str_or_blob sta.pswd
+D (248) nvs: nvs_get_str_or_blob sta.pmk
+D (248) nvs: nvs_get sta.chan 1
+D (248) nvs: nvs_get auto.conn 1
+D (248) nvs: nvs_get bssid.set 1
+D (248) nvs: nvs_get_str_or_blob sta.bssid
+D (248) nvs: nvs_get sta.lis_intval 2
+D (248) nvs: nvs_get sta.phym 1
+D (248) nvs: nvs_get sta.phybw 1
+D (248) nvs: nvs_get_str_or_blob sta.apsw
+D (248) nvs: nvs_get_str_or_blob sta.apinfo
+D (248) nvs: nvs_get sta.scan_method 1
+D (248) nvs: nvs_get sta.sort_method 1
+D (248) nvs: nvs_get sta.minrssi 1
+D (248) nvs: nvs_get sta.minauth 1
+D (248) nvs: nvs_get sta.pmf_e 1
+D (248) nvs: nvs_get sta.pmf_r 1
+D (248) nvs: nvs_get sta.btm_e 1
+D (248) nvs: nvs_get sta.rrm_e 1
+D (248) nvs: nvs_get sta.mbo_e 1
+D (248) nvs: nvs_get_str_or_blob ap.ssid
+D (248) nvs: nvs_get_str_or_blob ap.passwd
+D (248) nvs: nvs_get_str_or_blob ap.pmk
+D (248) nvs: nvs_get ap.chan 1
+D (248) nvs: nvs_get ap.authmode 1
+D (248) nvs: nvs_get ap.hidden 1
+D (248) nvs: nvs_get ap.max.conn 1
+D (248) nvs: nvs_get bcn.interval 2
+D (248) nvs: nvs_get ap.phym 1
+D (248) nvs: nvs_get ap.phybw 1
+D (248) nvs: nvs_get ap.sndchan 1
+D (248) nvs: nvs_get ap.pmf_e 1
+D (248) nvs: nvs_get ap.pmf_r 1
+D (248) nvs: nvs_get ap.p_cipher 1
+D (248) nvs: nvs_get lorate 1
+D (248) nvs: nvs_get_str_or_blob country
+D (248) nvs: nvs_get ap.ftm_r 1
+D (248) nvs: nvs_get sta.ft 1
+D (248) nvs: nvs_get sta.owe 1
+D (258) nvs: nvs_get sta.trans_d 1
+D (258) nvs: nvs_get sta.sae_h2e 1
+D (258) nvs: nvs_get sta.sae_pk_mode 1
+D (258) nvs: nvs_get sta.bss_retry 1
+D (258) nvs: nvs_get_str_or_blob sta.owe_data
+D (258) nvs: nvs_get sta.he_dcm 1
+D (258) nvs: nvs_get sta.he_dcm_c_tx 1
+D (258) nvs: nvs_get sta.he_dcm_c_rx 1
+D (258) nvs: nvs_get sta.he_mcs9_d 1
+D (258) nvs: nvs_get sta.he_su_b_d 1
+D (258) nvs: nvs_get sta.he_su_b_f_d 1
+D (258) nvs: nvs_get sta.he_mu_b_f_d 1
+D (258) nvs: nvs_get sta.he_cqi_f_d 1
+D (258) nvs: nvs_get_str_or_blob sta.sae_h2e_id
+D (258) nvs: nvs_get ap.sae_h2e 1
+D (258) nvs: nvs_get_str_or_blob ap.pmk_info
+D (258) nvs: nvs_get nan.phym 1
+D (258) nvs: nvs_get sta.pwr_reset 1
+D (258) nvs: nvs_get band_mode 1
+D (258) nvs: nvs_get sta.phym5g 1
+D (258) nvs: nvs_get ap.phym5g 1
+D (258) nvs: nvs_get sta.phybw5g 1
+D (258) nvs: nvs_get ap.phybw5g 1
+D (258) nvs: nvs_get ap.sndchan5g 1
+D (258) nvs: nvs_get ap.chan5g 1
+D (258) nvs: nvs_get ap.chanisset 1
+D (258) nvs: nvs_get ap.chan5gisset 1
+D (258) nvs: nvs_get sta.lowrate 1
+D (258) nvs: nvs_get ap.lowrate 1
+D (258) nvs: nvs_get sta.rssi_5g_adj 1
+D (258) nvs: nvs_get ap.csa_count 1
+D (258) nvs: nvs_get ap.dtim_period 1
+D (258) nvs: nvs_get ap.trans_d 1
+D (258) nvs: nvs_get ap.sae_ext 1
+D (258) nvs: nvs_get ap.bssmaxidle 2
+D (258) nvs: nvs_get ap.pro_keep_a 1
+D (258) nvs: nvs_get ap.gtk_rekey 2
+D (258) nvs: nvs_get sta.vht_su_b_d 1
+D (258) nvs: nvs_get sta.vht_mu_b_d 1
+D (258) nvs: nvs_get sta.vht_mcs8_e 1
+D (258) nvs: nvs_get sta.ina_time 2
+D (258) nvs: nvs_get ap.ina_time 2
+D (258) nvs: nvs_set ap.sndchan 1 1
+V (258) esp_adapter: thread sem get: sem=0x3fca519c
+[0;32mI (258) wifi_init: rx ba win: 6[0m
+[0;32mI (258) wifi_init: accept mbox: 6[0m
+[0;32mI (258) wifi_init: tcpip mbox: 32[0m
+[0;32mI (258) wifi_init: udp mbox: 6[0m
+[0;32mI (258) wifi_init: tcp mbox: 6[0m
+[0;32mI (258) wifi_init: tcp tx win: 5760[0m
+[0;32mI (258) wifi_init: tcp rx win: 5760[0m
+[0;32mI (258) wifi_init: tcp mss: 1440[0m
+[0;32mI (258) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (258) wifi_init: WiFi RX IRAM OP enabled[0m
+V (258) esp_adapter: thread sem get: sem=0x3fca519c
+V (258) esp_adapter: thread sem get: sem=0x3fca519c
+[0;32mI (258) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+D (258) phy_init: loading PHY init data from application binary
+D (268) nvs: nvs_open_from_partition phy 0
+D (268) nvs: nvs_get cal_version 4
+V (268) phy_init: phy_get_rf_cal_version: 1201
+D (268) nvs: nvs_get_str_or_blob cal_mac
+D (268) efuse: BLK1 REG1 [8-15], len=8 bits
+D (268) efuse: BLK1 REG1 [0-7], len=8 bits
+D (268) efuse: BLK1 REG0 [24-31], len=8 bits
+D (268) efuse: BLK1 REG0 [16-23], len=8 bits
+D (268) efuse: BLK1 REG0 [8-15], len=8 bits
+D (268) efuse: BLK1 REG0 [0-7], len=8 bits
+D (268) nvs: nvs_get_str_or_blob cal_data
+D (268) nvs: nvs_close 3
+D (268) efuse: BLK1 REG1 [8-15], len=8 bits
+D (268) efuse: BLK1 REG1 [0-7], len=8 bits
+D (268) efuse: BLK1 REG0 [24-31], len=8 bits
+D (268) efuse: BLK1 REG0 [16-23], len=8 bits
+D (268) efuse: BLK1 REG0 [8-15], len=8 bits
+D (268) efuse: BLK1 REG0 [0-7], len=8 bits
+D (278) temperature_sensor: range changed, change to index 2
+D (298) event: running post WIFI_EVENT:43 with handler 0x420089fe and context 0x3fcabc00 on loop 0x3fca19b8
+V (298) intr_alloc: esp_intr_alloc_intrstatus (cpu 0): checking args
+V (298) intr_alloc: esp_intr_alloc_intrstatus (cpu 0): Args okay. Resulting flags 0xE
+D (298) intr_alloc: Connected src 26 to int 8 (cpu 0)
+[5n
+ ===============================================================
+ |                  Steps to test FTM Initiator                 |
+ |                                                              |
+ |  1. Use 'scan' command to scan AP's. In results, check AP's  |
+ |     with tag '[FTM Responder]' for supported AP's            |
+ |  2. Optionally connect to the AP with 'sta <SSID> <password>'|
+ |  3. Initiate FTM with 'ftm -I -s <SSID>'                     |
+ |______________________________________________________________|
+ |                  Steps to test FTM Responder                 |
+ |                                                              |
+ |  1. Start SoftAP with command 'ap <SSID> <password>'         |
+ |  2. Optionally add '-c <ch>' to set channel, '-b 40' for 40M |
+ |  3. Use 'help' for detailed information for all parameters   |
+ ================================================================
+
+
+Type 'help' to get the list of commands.
+Use UP/DOWN arrows to navigate through command history.
+Press TAB when typing command name to auto-complete.
+[6n I (1128) main_task: Returned from app_main()
+[999C [6n [125Dftm> [0Kftm> f[6C[0Kftm> fy[7C[0Kftm> fyr[8C[0Kftm> fy[7C[0Kftm> f[6C[0Kftm> ft[7C[0Kftm> ftr[8C[0Kftm> ft[7C[0Kftm> ftm [-IRed] [-t times] [-w Wait time in mSec] [-c <0/8/16/24/32/64>] [-p <0-100 (x 100 mSec)>] [-s SSID] [-o Offset in cm[8C[0Kftm> ftm [9C[0Kftm> ftm -[10C[0Kftm> ftm -U[11C[0Kftm> ftm -[10C[0Kftm> ftm -I[11C[0Kftm> ftm -I [12C[0Kftm> ftm -I[11C[0Kftm> ftm -[10C[0Kftm> ftm [9C[0Kftm> ftm [-IRed] [-t times] [-w Wait time in mSec] [-c <0/8/16/24/32/64>] [-p <0-100 (x 100 mSec)>] [-s SSID] [-o Offset in cm[8C[0Kftm> ft[7C[0Kftm> f[6C[0Kftm> [5C[0Kftm> l[6C[0Kftm> lo[7C[0Kftm> log[8C[0Kftm> log_level <tag|*> <none|error|warn|info|debug|verbose>[14C[0Kftm> log_level [15C[0Kftm> log_level d[16C[0Kftm> log_level de[17C[0Kftm> log_level d[16C[0Kftm> log_level [15C[0Kftm> log_level *[16C[0Kftm> log_level * [17C[0Kftm> log_level * v[18C[0Kftm> log_level * ve[19C[0Kftm> log_level * ver[20C[0Kftm> log_level * verb[21C[0Kftm> log_level * verbo[22C[0Kftm> log_level * verbos[23C[0Kftm> log_level * verbose[24C[0Kftm> log_level * verbose[24C
+[6n [999C [6n [125Dftm> [0Kftm> log_level * verbose[24C[0Kftm> [5C[0Kftm> s[6C[0Kftm> st[7C[0Kftm> sta [-d] [<ssid>] [<pass>][8C[0Kftm> sta [9C[0Kftm> sta F[10C[0Kftm> sta FT[11C[0Kftm> sta FTM[12C[0Kftm> sta FTM[12C
+[0;32mI (23678) ftm_station: sta connecting to 'FTM'[0m
+V (23678) esp_adapter: thread sem create: sem=0x3fc9e6b0
+V (23678) esp_adapter: thread sem get: sem=0x3fc9e6b0
+[0;32mI (23688) wifi:mode : sta (a0:76:4e:1d:8e:84)[0m
+[0;32mI (23688) wifi:enable tsf[0m
+D (23688) wifi:filter: set rx policy=1
+D (23688) wifi:connect status 0 -> 0
+D (23688) event: running post WIFI_EVENT:2 with handler 0x420089fe and context 0x3fcabc00 on loop 0x3fca19b8
+V (23688) esp_adapter: thread sem get: sem=0x3fc9e6b0
+D (23688) wifi:clear blacklist
+V (23688) esp_adapter: thread sem get: sem=0x3fc9e6b0
+D (23688) wifi:Start wifi connect
+D (23688) wifi:connect status 0 -> 0
+D (23688) wifi:connect chan=0
+V (23688) wifi:nvs=0, ssid=WiFi_FTM_Responder2, channel=5
+V (23688) wifi:nvs=1, ssid=FTM, channel=255
+V (23688) wifi:ssid=FTM match nvs 1, channel=255
+D (23688) wifi:first chan=1
+D (23688) wifi:connect status 0 -> 1
+D (23688) wifi:filter: set rx policy=3
+D (23688) wifi:clear scan ap list
+D (23688) wifi:start scan: type=0x50f, priority=2, cb=0x420327d4, arg=0x0, ss_state=0x1, time=23698496, index=0
+V (23698) wifi:inter_channel_timeout: arg=0x0, ss_state=0x1
+D (23698) wifi:perform scan: ss_state=0x9, chan<1,0>, dur<0,120>
+V (23698) wifi:change: chan<1,0>, dur<0,120>
+V (23698) wifi:enter start op, arg=0x3fc9ab70
+V (23698) wifi:scan operation: state=0x3, chan<1,0>, arg=0x3fc9ab70, status=0
+V (23698) wifi:scan specific ssid=FTM
+V (23698) wifi:start max timer
+V (23698) wifi:updated connection retries to 0
+V (23698) wifi:home channel=0, new channel=1
+D (23698) wifi:profile match: ss_state=0x7
+V (23698) wifi:scan histroy table is not full yet, add
+V (23698) wifi:add ssid=FTM, chan=1 to scan history
+D (23708) wifi:scan end: arg=0x3fc9ab70, status=0, ss_state=0x7
+D (23708) wifi:find first mathched ssid, scan done
+V (23708) wifi:back home chan=<1,0>, current chan=<1,0>
+D (23708) wifi:filter: set rx policy=4
+D (23708) wifi:first chan=1
+V (23708) wifi:scan_done: arg=0x0, status=0, cur_time=23711708, scan_id=128, scan state=0
+V (23708) wifi:call scan_done cb, arg=0x0
+D (23708) wifi:handoff_cb: status=0
+V (23708) wifi:best bss has set.
+D (23708) wifi:ap found, mac=70:04:1d:1f:41:5d
+V (23708) wifi:bssid=70:04:1d:1f:41:5d, LR=0
+D (23708) wifi:going for connection with bssid=70:04:1d:1f:41:5d
+D (23708) wifi:new_bss=0x3fc99430, cur_bss=0x0, new_chan=<1,1>, cur_chan=1
+D (23708) wifi:filter: set rx policy=5
+[0;32mI (23708) wifi:new:<1,1>, old:<1,0>, ap:<255,255>, sta:<1,1>, prof:5, snd_ch_cfg:0x0[0m
+V (23708) wifi:ht40u freq=2422, chan=1
+D (23708) wifi:connect_op: status=0, auth=1, cipher=0 
+D (23718) wifi:connect_bss: auth=1, reconnect=0
+[0;32mI (23718) wifi:state: init -> auth (0xb0)[0m
+D (23718) wifi:start 1000ms AUTH timer
+D (23718) wifi:clear scan ap list
+D (23718) event: running post WIFI_EVENT:43 with handler 0x420089fe and context 0x3fcabc00 on loop 0x3fca19b8
+D (23718) wifi:recv auth: seq=2, status=0, algo=0
+[0;32mI (23718) wifi:state: auth -> assoc (0x0)[0m
+D (23718) wifi:restart connect 1000ms timer for assoc
+D (23728) wifi:recv assoc: type=0x10
+D (23728) wifi:filter: set rx policy=6
+[0;32mI (23728) wifi:state: assoc -> run (0x10)[0m
+D (23728) wifi:start 10s connect timer for 4 way handshake
+[0;32mI (23728) wifi:connected with FTM, aid = 1, channel 1, 40U, bssid = 70:04:1d:1f:41:5d[0m
+[0;32mI (23728) wifi:security: Open Auth, phy: bgn, rssi: -12[0m
+D (23728) wifi:remove all except 70:04:1d:1f:41:5d from rc list
+D (23728) wifi:clear blacklist
+D (23728) wifi:filter: set rx policy=7
+[0;32mI (23728) wifi:pm start, type: 1[0m
+
+[0;32mI (23728) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (23728) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+D (23728) wifi:Send sta connected event
+D (23728) wifi:connect status 1 -> 5
+D (23738) wifi:obss scan is disabled
+D (23738) wifi:start obss scan: obss scan is stopped
+D (23738) event: running post WIFI_EVENT:4 with handler 0x420089fe and context 0x3fcabc00 on loop 0x3fca19b8
+[0;32mI (23738) ftm_station: Connected to FTM (BSSID: 70:04:1d:1f:41:5d, Channel: 1)[0m
+[6n D (23818) wifi:bcnd: 0 -> 1312
+[0;32mI (23818) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[999C [6n [125Dftm> [0Kftm> sta FTM[12C[0Kftm> [5C[0Kftm> l[6C[0Kftm> lo[7C[0Kftm> log[8C[0Kftm> log_level <tag|*> <none|error|warn|info|debug|verbose>[14C[0Kftm> log_level [15C[0Kftm> log_level f[16C[0Kftm> log_level ft[17C[0Kftm> log_level ftm[18C[0Kftm> log_level ftm*[19C[0Kftm> log_level ftm[18C[0Kftm> log_level ftm [19C[0Kftm> log_level ftm v[20C[0Kftm> log_level ftm ve[21C[0Kftm> log_level ftm ver[22C[0Kftm> log_level ftm verb[23C[0Kftm> log_level ftm verbo[24C[0Kftm> log_level ftm verbos[25C[0Kftm> log_level ftm verbose[26C[0Kftm> log_level ftm verbose[26C
+[6n [999C [6n [125Dftm> [0Kftm> log_level ftm verbose[26C[0Kftm> log_level ftm verbos[25C[0Kftm> log_level ftm verbo[24C[0Kftm> log_level ftm verb[23C[0Kftm> log_level ftm ver[22C[0Kftm> log_level ftm ve[21C[0Kftm> log_level ftm v[20C[0Kftm> log_level ftm [19C[0Kftm> log_level ftm[18C[0Kftm> log_level ft[17C[0Kftm> log_level f[16C[0Kftm> log_level [15C[0Kftm> log_level w[16C[0Kftm> log_level wi[17C[0Kftm> log_level wif[18C[0Kftm> log_level wifi[19C[0Kftm> log_level wifi [20C[0Kftm> log_level wifi d[21C[0Kftm> log_level wifi de[22C[0Kftm> log_level wifi deb[23C[0Kftm> log_level wifi debu[24C[0Kftm> log_level wifi debug[25C[0Kftm> log_level wifi debug[25C
+[6n [999C [6n [125Dftm> [0Kftm> f[6C[0Kftm> fr[7C[0Kftm> f[6C[0Kftm> ft[7C[0Kftm> ftm [-IRed] [-t times] [-w Wait time in mSec] [-c <0/8/16/24/32/64>] [-p <0-100 (x 100 mSec)>] [-s SSID] [-o Offset in cm[8C[0Kftm> ftm [9C[0Kftm> ftm -[10C[0Kftm> ftm -5[11C[0Kftm> ftm -[10C[0Kftm> ftm -6[11C[0Kftm> ftm -[10C[0Kftm> ftm [9C[0Kftm> ftm I[10C[0Kftm> ftm [9C[0Kftm> ftm -[10C[0Kftm> ftm [9C[0Kftm> ftm [-IRed] [-t times] [-w Wait time in mSec] [-c <0/8/16/24/32/64>] [-p <0-100 (x 100 mSec)>] [-s SSID] [-o Offset in cm[8C[0Kftm> ftm [9C[0Kftm> ftm -[10C[0Kftm> ftm -Y[11C[0Kftm> ftm -[10C[0Kftm> ftm -I[11C[0Kftm> ftm -I [12C[0Kftm> ftm -I f[13C[0Kftm> ftm -I [12C[0Kftm> ftm -I -[13C[0Kftm> ftm -I -w[14C[0Kftm> ftm -I -[13C[0Kftm> ftm -I -f[14C[0Kftm> ftm -I -[13C[0Kftm> ftm -I -w[14C[0Kftm> ftm -I -[13C[0Kftm> ftm -I [12C[0Kftm> ftm -I -[13C[0Kftm> ftm -I [12C[0Kftm> ftm -I -[13C[0Kftm> ftm -I -w[14C[0Kftm> ftm -I -[13C[0Kftm> ftm -I [12C[0Kftm> ftm -I -[13C[0Kftm> ftm -I -v[14C[0Kftm> ftm -I -[13C[0Kftm> ftm -I [12C[0Kftm> ftm -I -[13C[0Kftm> ftm -I -v[14C[0Kftm> ftm -I -[13C[0Kftm> ftm -I [12C[0Kftm> ftm -I -[13C[0Kftm> ftm -I -f[14C[0Kftm> ftm -I -[13C[0Kftm> ftm -I [12C[0Kftm> ftm -I -[13C[0Kftm> ftm -I -v[14C[0Kftm> ftm -I -[13C[0Kftm> ftm -I [12C[0Kftm> ftm -I -[13C[0Kftm> ftm -I -t[14C[0Kftm> ftm -I -t [15C[0Kftm> ftm -I -t 5[16C[0Kftm> ftm -I -t 5 [17C[0Kftm> ftm -I -t 5 -[18C[0Kftm> ftm -I -t 5 -v[19C[0Kftm> ftm -I -t 5 -[18C[0Kftm> ftm -I -t 5 -t[19C[0Kftm> ftm -I -t 5 -[18C[0Kftm> ftm -I -t 5 [17C[0Kftm> ftm -I -t 5 =[18C[0Kftm> ftm -I -t 5 [17C[0Kftm> ftm -I -t 5 -[18C[0Kftm> ftm -I -t 5 -5[19C[0Kftm> ftm -I -t 5 -55[20C[0Kftm> ftm -I -t 5 -5[19C[0Kftm> ftm -I -t 5 -[18C[0Kftm> ftm -I -t 5 [17C[0Kftm> ftm -I -t 5 -[18C[0Kftm> ftm -I -t 5 -c[19C[0Kftm> ftm -I -t 5 -c [20C[0Kftm> ftm -I -t 5 -c[19C[0Kftm> ftm -I -t 5 -[18C[0Kftm> ftm -I -t 5 [17C[0Kftm> ftm -I -t 5[16C[0Kftm> ftm -I -t 5[16C
+[0;32mI (108348) ftm_station: Requesting FTM session with Frm Count - 32, Burst Period - 200mSec (0: No Preference)[0m
+V (108348) esp_adapter: thread sem get: sem=0x3fc9e6b0
+[0;33mW (108358) wifi:Starting FTM session with 70:04:1d:1f:41:5d in 49 mSec[0m
+[0;33mW (108358) wifi:Mode: non-ASAP, Bursts: 8, FTM's per burst: 4, Burst Period: 200mSec, Burst Duration: 32000uSec[0m
+[0;33mW (109838) wifi:FTM session ends with 31 valid readings out of 31 readings received, Avg raw RTT: 9.224 nSec, Avg RSSI: -17[0m
+D (109838) event: running post WIFI_EVENT:17 with handler 0x420089fe and context 0x3fcabc00 on loop 0x3fca19b8
+[0;32mI (109838) ftm_station: Estimated RTT - 9 nSec, Estimated Distance - 1.35 meters[0m
+[0;32mI (109838) ftm_station: Requesting FTM session with Frm Count - 32, Burst Period - 200mSec (0: No Preference)[0m
+V (109838) esp_adapter: thread sem get: sem=0x3fc9e6b0
+[0;33mW (109848) wifi:Starting FTM session with 70:04:1d:1f:41:5d in 97 mSec[0m
+[0;33mW (109848) wifi:Mode: non-ASAP, Bursts: 8, FTM's per burst: 4, Burst Period: 200mSec, Burst Duration: 32000uSec[0m
+[0;33mW (111378) wifi:FTM session ends with 31 valid readings out of 31 readings received, Avg raw RTT: 9.224 nSec, Avg RSSI: -17[0m
+D (111378) event: running post WIFI_EVENT:17 with handler 0x420089fe and context 0x3fcabc00 on loop 0x3fca19b8
+[0;32mI (111378) ftm_station: Estimated RTT - 9 nSec, Estimated Distance - 1.35 meters[0m
+[0;32mI (111378) ftm_station: Requesting FTM session with Frm Count - 32, Burst Period - 200mSec (0: No Preference)[0m
+V (111378) esp_adapter: thread sem get: sem=0x3fc9e6b0
+[0;33mW (111388) wifi:Starting FTM session with 70:04:1d:1f:41:5d in 94 mSec[0m
+[0;33mW (111388) wifi:Mode: non-ASAP, Bursts: 8, FTM's per burst: 4, Burst Period: 200mSec, Burst Duration: 32000uSec[0m
+[0;33mW (112918) wifi:FTM session ends with 30 valid readings out of 30 readings received, Avg raw RTT: 8.958 nSec, Avg RSSI: -17[0m
+D (112918) event: running post WIFI_EVENT:17 with handler 0x420089fe and context 0x3fcabc00 on loop 0x3fca19b8
+[0;32mI (112918) ftm_station: Estimated RTT - 8 nSec, Estimated Distance - 1.20 meters[0m
+[0;32mI (112918) ftm_station: Requesting FTM session with Frm Count - 32, Burst Period - 200mSec (0: No Preference)[0m
+V (112928) esp_adapter: thread sem get: sem=0x3fc9e6b0
+[0;33mW (112928) wifi:Starting FTM session with 70:04:1d:1f:41:5d in 86 mSec[0m
+[0;33mW (112928) wifi:Mode: non-ASAP, Bursts: 8, FTM's per burst: 4, Burst Period: 200mSec, Burst Duration: 32000uSec[0m
+[0;33mW (114458) wifi:FTM session ends with 29 valid readings out of 29 readings received, Avg raw RTT: 9.267 nSec, Avg RSSI: -17[0m
+D (114458) event: running post WIFI_EVENT:17 with handler 0x420089fe and context 0x3fcabc00 on loop 0x3fca19b8
+[0;32mI (114458) ftm_station: Estimated RTT - 9 nSec, Estimated Distance - 1.35 meters[0m
+[0;32mI (114458) ftm_station: Requesting FTM session with Frm Count - 32, Burst Period - 200mSec (0: No Preference)[0m
+V (114458) esp_adapter: thread sem get: sem=0x3fc9e6b0
+[0;33mW (114468) wifi:Starting FTM session with 70:04:1d:1f:41:5d in 84 mSec[0m
+[0;33mW (114468) wifi:Mode: non-ASAP, Bursts: 8, FTM's per burst: 4, Burst Period: 200mSec, Burst Duration: 32000uSec[0m
+[0;33mW (115978) wifi:FTM session ends with 31 valid readings out of 31 readings received, Avg raw RTT: 9.274 nSec, Avg RSSI: -17[0m
+D (115988) event: running post WIFI_EVENT:17 with handler 0x420089fe and context 0x3fcabc00 on loop 0x3fca19b8
+[0;32mI (115988) ftm_station: Estimated RTT - 9 nSec, Estimated Distance - 1.35 meters[0m
+[6n [999C [6n [125Dftm> 

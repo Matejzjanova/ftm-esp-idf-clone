@@ -1,0 +1,203 @@
+Command: /home/misha/.espressif/python_env/idf5.5_py3.12_env/bin/python /home/misha/esp/esp-idf/tools/idf_monitor.py -p /dev/ttyACM1 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32c3 --revision 3 --decode-panic backtrace /home/misha/Projects/ftm/build/ftm.elf /home/misha/Projects/ftm/build/bootloader/bootloader.elf -m '/home/misha/.espressif/python_env/idf5.5_py3.12_env/bin/python' '/home/misha/esp/esp-idf/tools/idf.py'
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0xd (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4004c976
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fcd5830,len:0x1fac
+load:0x403cbf10,len:0xc9c
+load:0x403ce710,len:0x3664
+entry 0x403cbf1a
+[0;32mI (24) boot: ESP-IDF v5.5.1 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Dec  8 2025 00:41:27[0m
+D (24) bootloader_flash: XMC chip detected by RDID (00204016), skip.
+D (25) bootloader_flash: mmu set block paddr=0x00000000 (was 0xffffffff)
+D (25) bootloader_flash: mmu set block paddr=0x00000000 (was 0xffffffff)
+D (25) bootloader_flash: mmu set block paddr=0x00000000 (was 0xffffffff)
+D (25) bootloader_flash: mmu set block paddr=0x00000000 (was 0xffffffff)
+D (26) bootloader_flash: mmu set block paddr=0x00000000 (was 0xffffffff)
+D (26) bootloader_flash: mmu set block paddr=0x00000000 (was 0xffffffff)
+[0;32mI (26) boot: chip revision: v0.3[0m
+[0;32mI (26) boot: efuse block revision: v1.2[0m
+D (26) boot.esp32c3: magic e9
+D (27) boot.esp32c3: segments 03
+D (27) boot.esp32c3: spi_mode 02
+D (27) boot.esp32c3: spi_speed 0f
+D (27) boot.esp32c3: spi_size 01
+[0;32mI (27) boot.esp32c3: SPI Speed      : 80MHz[0m
+[0;32mI (27) boot.esp32c3: SPI Mode       : DIO[0m
+[0;32mI (27) boot.esp32c3: SPI Flash Size : 2MB[0m
+D (27) boot: Enabling RTCWDT(9000 ms)
+[0;32mI (28) boot: Enabling RNG early entropy source...[0m
+D (28) bootloader_flash: rodata starts from paddr=0x00008000, size=0xc00, will be mapped to vaddr=0x3c000000
+V (28) bootloader_flash: after mapping, starting from paddr=0x00000000 and vaddr=0x3c000000, 0x10000 bytes are mapped
+D (28) boot: mapped partition table 0x8000 at 0x3c008000
+D (29) flash_parts: partition table verified, 4 entries
+[0;32mI (29) boot: Partition Table:[0m
+[0;32mI (29) boot: ## Label            Usage          Type ST Offset   Length[0m
+D (29) boot: load partition table entry 0x3c008000
+D (29) boot: type=1 subtype=2
+[0;32mI (29) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+D (30) boot: load partition table entry 0x3c008020
+D (30) boot: type=1 subtype=1
+[0;32mI (30) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+D (30) boot: load partition table entry 0x3c008040
+D (30) boot: type=0 subtype=0
+[0;32mI (31) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (31) boot: End of partition table[0m
+D (31) boot: Trying partition index -1 offs 0x10000 size 0x100000
+D (31) esp_image: reading image header @ 0x10000
+D (31) bootloader_flash: mmu set block paddr=0x00010000 (was 0xffffffff)
+D (32) bootloader_flash: mmu set block paddr=0x00010000 (was 0xffffffff)
+D (32) bootloader_flash: mmu set block paddr=0x00010000 (was 0xffffffff)
+D (32) bootloader_flash: mmu set block paddr=0x00010000 (was 0xffffffff)
+D (33) bootloader_flash: mmu set block paddr=0x00010000 (was 0xffffffff)
+D (33) bootloader_flash: mmu set block paddr=0x00010000 (was 0xffffffff)
+D (33) esp_image: image header: 0xe9 0x06 0x02 0x01 403803f2
+V (33) esp_image: loading segment header 0 at offset 0x10018
+D (33) bootloader_flash: mmu set block paddr=0x00010000 (was 0xffffffff)
+D (34) bootloader_flash: mmu set block paddr=0x00010000 (was 0xffffffff)
+V (34) esp_image: segment data length 0x1a5f8 data starts 0x10020
+V (34) esp_image: MMU page size 0x10000
+V (34) esp_image: segment 0 map_segment 1 segment_data_offs 0x10020 load_addr 0x3c0a0020
+[0;32mI (35) esp_image: segment 0: paddr=00010020 vaddr=3c0a0020 size=1a5f8h (108024) map[0m
+D (35) esp_image: free data page_count 0x00000080
+D (35) bootloader_flash: rodata starts from paddr=0x00010020, size=0x1a5f8, will be mapped to vaddr=0x3c000000
+V (36) bootloader_flash: after mapping, starting from paddr=0x00010000 and vaddr=0x3c000000, 0x20000 bytes are mapped
+V (53) esp_image: loading segment header 1 at offset 0x2a618
+D (53) bootloader_flash: mmu set block paddr=0x00020000 (was 0xffffffff)
+D (53) bootloader_flash: mmu set block paddr=0x00020000 (was 0xffffffff)
+V (54) esp_image: segment data length 0x2ddc data starts 0x2a620
+V (54) esp_image: MMU page size 0x10000
+V (54) esp_image: segment 1 map_segment 0 segment_data_offs 0x2a620 load_addr 0x3fc95400
+[0;32mI (54) esp_image: segment 1: paddr=0002a620 vaddr=3fc95400 size=02ddch ( 11740) load[0m
+D (55) esp_image: free data page_count 0x00000080
+D (55) bootloader_flash: rodata starts from paddr=0x0002a620, size=0x2ddc, will be mapped to vaddr=0x3c000000
+V (55) bootloader_flash: after mapping, starting from paddr=0x00020000 and vaddr=0x3c000000, 0x10000 bytes are mapped
+V (58) esp_image: loading segment header 2 at offset 0x2d3fc
+D (58) bootloader_flash: mmu set block paddr=0x00020000 (was 0xffffffff)
+D (58) bootloader_flash: mmu set block paddr=0x00020000 (was 0xffffffff)
+V (59) esp_image: segment data length 0x2c14 data starts 0x2d404
+V (59) esp_image: MMU page size 0x10000
+V (59) esp_image: segment 2 map_segment 0 segment_data_offs 0x2d404 load_addr 0x40380000
+[0;32mI (59) esp_image: segment 2: paddr=0002d404 vaddr=40380000 size=02c14h ( 11284) load[0m
+D (60) esp_image: free data page_count 0x00000080
+D (60) bootloader_flash: rodata starts from paddr=0x0002d404, size=0x2c14, will be mapped to vaddr=0x3c000000
+V (60) bootloader_flash: after mapping, starting from paddr=0x00020000 and vaddr=0x3c000000, 0x20000 bytes are mapped
+V (63) esp_image: loading segment header 3 at offset 0x30018
+D (63) bootloader_flash: mmu set block paddr=0x00030000 (was 0xffffffff)
+D (63) bootloader_flash: mmu set block paddr=0x00030000 (was 0xffffffff)
+V (63) esp_image: segment data length 0x9d8f0 data starts 0x30020
+V (64) esp_image: MMU page size 0x10000
+V (64) esp_image: segment 3 map_segment 1 segment_data_offs 0x30020 load_addr 0x42000020
+[0;32mI (64) esp_image: segment 3: paddr=00030020 vaddr=42000020 size=9d8f0h (645360) map[0m
+D (64) esp_image: free data page_count 0x00000080
+D (65) bootloader_flash: rodata starts from paddr=0x00030020, size=0x9d8f0, will be mapped to vaddr=0x3c000000
+V (65) bootloader_flash: after mapping, starting from paddr=0x00030000 and vaddr=0x3c000000, 0xa0000 bytes are mapped
+V (166) esp_image: loading segment header 4 at offset 0xcd910
+D (166) bootloader_flash: mmu set block paddr=0x000c0000 (was 0xffffffff)
+D (167) bootloader_flash: mmu set block paddr=0x000c0000 (was 0xffffffff)
+V (167) esp_image: segment data length 0x126b8 data starts 0xcd918
+V (167) esp_image: MMU page size 0x10000
+V (167) esp_image: segment 4 map_segment 0 segment_data_offs 0xcd918 load_addr 0x40382c14
+[0;32mI (168) esp_image: segment 4: paddr=000cd918 vaddr=40382c14 size=126b8h ( 75448) load[0m
+D (168) esp_image: free data page_count 0x00000080
+D (168) bootloader_flash: rodata starts from paddr=0x000cd918, size=0x126b8, will be mapped to vaddr=0x3c000000
+V (168) bootloader_flash: after mapping, starting from paddr=0x000c0000 and vaddr=0x3c000000, 0x20000 bytes are mapped
+V (183) esp_image: loading segment header 5 at offset 0xdffd0
+D (183) bootloader_flash: mmu set block paddr=0x000d0000 (was 0xffffffff)
+D (184) bootloader_flash: mmu set block paddr=0x000d0000 (was 0xffffffff)
+V (184) esp_image: segment data length 0x20 data starts 0xdffd8
+V (184) esp_image: MMU page size 0x10000
+V (184) esp_image: segment 5 map_segment 0 segment_data_offs 0xdffd8 load_addr 0x50000000
+[0;32mI (184) esp_image: segment 5: paddr=000dffd8 vaddr=50000000 size=00020h (    32) load[0m
+D (185) esp_image: free data page_count 0x00000080
+D (185) bootloader_flash: rodata starts from paddr=0x000dffd8, size=0x20, will be mapped to vaddr=0x3c000000
+V (185) bootloader_flash: after mapping, starting from paddr=0x000d0000 and vaddr=0x3c000000, 0x10000 bytes are mapped
+V (186) esp_image: image start 0x00010000 end of last section 0x000dfff8
+D (186) bootloader_flash: mmu set block paddr=0x000d0000 (was 0xffffffff)
+D (186) bootloader_flash: mmu set block paddr=0x000d0000 (was 0xffffffff)
+D (187) bootloader_flash: mmu set block paddr=0x000e0000 (was 0xffffffff)
+D (187) bootloader_flash: mmu set block paddr=0x000e0000 (was 0xffffffff)
+D (187) bootloader_flash: mmu set block paddr=0x000e0000 (was 0xffffffff)
+D (187) bootloader_flash: mmu set block paddr=0x000e0000 (was 0xffffffff)
+D (188) bootloader_flash: mmu set block paddr=0x000e0000 (was 0xffffffff)
+D (188) bootloader_flash: mmu set block paddr=0x000e0000 (was 0xffffffff)
+D (188) bootloader_flash: mmu set block paddr=0x000e0000 (was 0xffffffff)
+D (188) bootloader_flash: mmu set block paddr=0x000e0000 (was 0xffffffff)
+D (188) boot: Calculated hash: 3e4d2e27e339146d5c10f2d8698beca3dc2bbcbec73583cd6d32b7498b846c2c
+[0;32mI (195) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (195) boot: Disabling RNG early entropy source...[0m
+D (195) boot: Mapping segment 0 as DROM
+D (195) boot: Mapping segment 3 as IROM
+D (195) boot: calling set_cache_and_start_app
+D (195) boot: configure drom and irom and start
+V (196) boot: rodata starts from paddr=0x00010020, vaddr=0x3c0a0020, size=0x1a5f8
+V (196) boot: after mapping rodata, starting from paddr=0x00010000 and vaddr=0x3c0a0000, 0x20000 bytes are mapped
+V (196) boot: mapped one page of the rodata, from paddr=0x00010000 and vaddr=0x3c7f0000, 0x10000 bytes are mapped
+V (197) boot: text starts from paddr=0x00030020, vaddr=0x42000020, size=0x9d8f0
+V (197) boot: after mapping text, starting from paddr=0x00030000 and vaddr=0x42000000, 0xa0000 bytes are mapped
+D (197) boot: start: 0x403803f2
+[0;32mI (198) cpu_start: Unicore app[0m
+[0;32mI (206) cpu_start: Pro cpu start user code[0m
+[0;32mI (206) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (206) app_init: Application information:[0m
+[0;32mI (206) app_init: Project name:     ftm[0m
+[0;32mI (207) app_init: App version:      1[0m
+[0;32mI (207) app_init: Compile time:     Dec  8 2025 00:41:26[0m
+[0;32mI (207) app_init: ELF file SHA256:  b61abfd9e...[0m
+[0;32mI (207) app_init: ESP-IDF:          v5.5.1[0m
+[0;32mI (207) efuse_init: Min chip rev:     v0.3[0m
+[0;32mI (207) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (207) efuse_init: Chip rev:         v0.3[0m
+[0;32mI (207) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (208) heap_init: At 3FC9C5A0 len 00023A60 (142 KiB): RAM[0m
+[0;32mI (208) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM[0m
+[0;32mI (208) heap_init: At 3FCDC710 len 00002950 (10 KiB): Retention RAM[0m
+[0;32mI (208) heap_init: At 50000020 len 00001FC8 (7 KiB): RTCRAM[0m
+[0;32mI (209) spi_flash: detected chip: generic[0m
+[0;32mI (209) spi_flash: flash io: dio[0m
+[0;33mW (209) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (210) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (210) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (211) main_task: Started on CPU0[0m
+[0;32mI (211) main_task: Calling app_main()[0m
+[0;32mI (211) pp: pp rom version: 9387209[0m
+[0;32mI (221) net80211: net80211 rom version: 9387209[0m
+[0;32mI (231) wifi_init: rx ba win: 6[0m
+[0;32mI (231) wifi_init: accept mbox: 6[0m
+[0;32mI (231) wifi_init: tcpip mbox: 32[0m
+[0;32mI (231) wifi_init: udp mbox: 6[0m
+[0;32mI (231) wifi_init: tcp mbox: 6[0m
+[0;32mI (231) wifi_init: tcp tx win: 5760[0m
+[0;32mI (231) wifi_init: tcp rx win: 5760[0m
+[0;32mI (231) wifi_init: tcp mss: 1440[0m
+[0;32mI (231) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (231) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (241) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[5n
+ ===============================================================
+ |                  Steps to test FTM Initiator                 |
+ |                                                              |
+ |  1. Use 'scan' command to scan AP's. In results, check AP's  |
+ |     with tag '[FTM Responder]' for supported AP's            |
+ |  2. Optionally connect to the AP with 'sta <SSID> <password>'|
+ |  3. Initiate FTM with 'ftm -I -s <SSID>'                     |
+ |______________________________________________________________|
+ |                  Steps to test FTM Responder                 |
+ |                                                              |
+ |  1. Start SoftAP with command 'ap <SSID> <password>'         |
+ |  2. Optionally add '-c <ch>' to set channel, '-b 40' for 40M |
+ |  3. Use 'help' for detailed information for all parameters   |
+ ================================================================
+
+
+Type 'help' to get the list of commands.
+Use UP/DOWN arrows to navigate through command history.
+Press TAB when typing command name to auto-complete.
+[6n I (411) main_task: Returned from app_main()
+[999C [6n [125Dftm> [0Kftm> l[6C[0Kftm> lo[7C[0Kftm> log[8C[0Kftm> log_level <tag|*> <none|error|warn|info|debug|verbose>[14C[0Kftm> log_level [15C[0Kftm> log_level *[16C[0Kftm> log_level * [17C[0Kftm> log_level * v[18C[0Kftm> log_level * ve[19C[0Kftm> log_level * ver[20C[0Kftm> log_level * verb[21C[0Kftm> log_level * verbo[22C[0Kftm> log_level * verbos[23C[0Kftm> log_level * verbose[24C[0Kftm> log_level * verbose[24C
+Can't set log level to verbose, max level limited in menuconfig to info. Please increase CONFIG_LOG_MAXIMUM_LEVEL in menuconfig.
+Command returned non-zero error code: 0x1 (ERROR)
+[6n [999C [6n [125Dftm> [0Kftm> log_level * verbose[24C[0Kftm> [5C[0Kftm> [6C[0Kftm> :[7C[0Kftm> [6C[0Kftm> [5C[0Kftm> q[6C[0Kftm> [5C

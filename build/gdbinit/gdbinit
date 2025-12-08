@@ -1,0 +1,2 @@
+source /home/misha/Projects/ftm/build/gdbinit/symbols
+source /home/misha/Projects/ftm/build/gdbinit/connect

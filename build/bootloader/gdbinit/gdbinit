@@ -1,0 +1,2 @@
+source /home/misha/Projects/ftm/build/bootloader/gdbinit/symbols
+source /home/misha/Projects/ftm/build/bootloader/gdbinit/connect
